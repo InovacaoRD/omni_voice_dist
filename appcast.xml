@@ -6,16 +6,16 @@
     <description>Voz vira texto, instantâneo no Mac.</description>
     <language>pt-BR</language>
     <item>
-      <title>OMNI Voice 0.1.64</title>
-      <description><![CDATA[Para de transcrever quando você não fala nada: capturas silenciosas agora são descartadas pela energia do áudio, eliminando alucinações do tipo 'ea i' / 'obrigado' em gravações mudas. Inclui o equalizador de voz, a colagem automática corrigida e o painel de transcrições recentes.]]></description>
-      <pubDate>Sat, 27 Jun 2026 18:24:05 +0000</pubDate>
-      <sparkle:version>0.1.64</sparkle:version>
-      <sparkle:shortVersionString>0.1.64</sparkle:shortVersionString>
+      <title>OMNI Voice 0.1.65</title>
+      <description><![CDATA[Adiciona Apple Foundation Model (macOS 26) como LLM on-device no Neural Engine. Pipeline local ajustado: gate de cleanup e addsPunctuation do Apple Speech desligados quando há LLM, prompt do Ditado reforçado.]]></description>
+      <pubDate>Fri, 03 Jul 2026 16:43:08 +0000</pubDate>
+      <sparkle:version>0.1.65</sparkle:version>
+      <sparkle:shortVersionString>0.1.65</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/InovacaoRD/omni_voice_dist/releases/download/v0.1.64/OMNI.Voice.dmg"
-        sparkle:edSignature="zXQXn0nsZHr+6JhL6sjpa+VaIakivmNSB2DotaCNDKVEU0T5VC5wxJ9hlzxHaQR3OWDMnvhEwEYa+8hyRw2YAA=="
-        length="27306670"
+        url="https://github.com/InovacaoRD/omni_voice_dist/releases/download/v0.1.65/OMNI.Voice.dmg"
+        sparkle:edSignature="7RkD5Z3gZJ5HvluoYde1ZnY7FnobYEOd17oI3Cj2PX+AEbIpGls/CM3HlI7ldglGT8mCpFbM8XgZghI6ZvQeDA=="
+        length="27336654"
         type="application/octet-stream" />
     </item>
   </channel>
