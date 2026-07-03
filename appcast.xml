@@ -6,16 +6,16 @@
     <description>Voz vira texto, instantâneo no Mac.</description>
     <language>pt-BR</language>
     <item>
-      <title>OMNI Voice 0.1.65</title>
-      <description><![CDATA[Adiciona Apple Foundation Model (macOS 26) como LLM on-device no Neural Engine. Pipeline local ajustado: gate de cleanup e addsPunctuation do Apple Speech desligados quando há LLM, prompt do Ditado reforçado.]]></description>
-      <pubDate>Fri, 03 Jul 2026 16:43:08 +0000</pubDate>
-      <sparkle:version>0.1.65</sparkle:version>
-      <sparkle:shortVersionString>0.1.65</sparkle:shortVersionString>
+      <title>OMNI Voice 0.1.66</title>
+      <description><![CDATA[Corrige prompt do Ditado: instrução direta de correção ortográfica e acentuação no lugar do prompt experimental que falhava.]]></description>
+      <pubDate>Fri, 03 Jul 2026 16:54:22 +0000</pubDate>
+      <sparkle:version>0.1.66</sparkle:version>
+      <sparkle:shortVersionString>0.1.66</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/InovacaoRD/omni_voice_dist/releases/download/v0.1.65/OMNI.Voice.dmg"
-        sparkle:edSignature="7RkD5Z3gZJ5HvluoYde1ZnY7FnobYEOd17oI3Cj2PX+AEbIpGls/CM3HlI7ldglGT8mCpFbM8XgZghI6ZvQeDA=="
-        length="27336654"
+        url="https://github.com/InovacaoRD/omni_voice_dist/releases/download/v0.1.66/OMNI.Voice.dmg"
+        sparkle:edSignature="t7VV/OA45JxJ+cdQC2Zg2IunSJeBAS5oHYmRvaoEQbcr8FiI0dCfOv4vuPeeQCvC3TFzEkol84INtFLERhryBA=="
+        length="27309275"
         type="application/octet-stream" />
     </item>
   </channel>
