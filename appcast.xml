@@ -6,16 +6,16 @@
     <description>Voz vira texto, instantâneo no Mac.</description>
     <language>pt-BR</language>
     <item>
-      <title>OMNI Voice 0.1.66</title>
-      <description><![CDATA[Corrige prompt do Ditado: instrução direta de correção ortográfica e acentuação no lugar do prompt experimental que falhava.]]></description>
-      <pubDate>Fri, 03 Jul 2026 16:54:22 +0000</pubDate>
-      <sparkle:version>0.1.66</sparkle:version>
-      <sparkle:shortVersionString>0.1.66</sparkle:shortVersionString>
+      <title>OMNI Voice 0.2.1</title>
+      <description><![CDATA[Correções: microfones externos fracos voltam a transcrever; áudio não se perde em falha de conexão (reenvio automático); áudios longos deixam de falhar (compressão de áudio otimizada).]]></description>
+      <pubDate>Tue, 14 Jul 2026 19:46:45 +0000</pubDate>
+      <sparkle:version>0.2.1</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/InovacaoRD/omni_voice_dist/releases/download/v0.1.66/OMNI.Voice.dmg"
-        sparkle:edSignature="t7VV/OA45JxJ+cdQC2Zg2IunSJeBAS5oHYmRvaoEQbcr8FiI0dCfOv4vuPeeQCvC3TFzEkol84INtFLERhryBA=="
-        length="27309275"
+        url="https://github.com/InovacaoRD/omni_voice_dist/releases/download/v0.2.1/OMNI.Voice.dmg"
+        sparkle:edSignature="SHCJeYwbzMcQTdSgXpsUbTL2QaljzNsYeuAuXdgygnzb8txzI2aqwoVSccmtS6z6uxnXqC0857WSnYZj9aQRAQ=="
+        length="27348006"
         type="application/octet-stream" />
     </item>
   </channel>
