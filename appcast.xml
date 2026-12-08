@@ -6,29 +6,18 @@
     <description>Voz vira texto, instantâneo no Mac.</description>
     <language>pt-BR</language>
     <item>
-      <title>OMNI Voice 1.0.0</title>
-      <description><![CDATA[Versão 1.0.0 — focada em ditado e transcrição.
+      <title>OMNI Voice 1.1.0</title>
+      <description><![CDATA[Versão 1.1.0 — atualizações automáticas.
 
-Correções:
-• O app não fecha mais ao ligar o microfone com fones Bluetooth.
-• Com AirPods ou outro fone Bluetooth conectado, a gravação usa o microfone do Mac e o som do fone fica limpo, sem chiado (dá para mudar em Configurações).
-• A segunda gravação seguida não dá mais erro.
-
-Mais rápido:
-• A fala é reconhecida enquanto você fala; o texto sai logo depois que você solta a tecla.
-• Se a revisão do texto pela IA demorar, o app tenta de novo automaticamente.
-
-Mais enxuto (app de 65 MB para 16 MB):
-• Saem a leitura em voz alta, a captura de áudio do sistema, a transcrição de arquivo e a IA local Gemma.
-• Ficam os modos Ditado e Tradução → Inglês.]]></description>
-      <pubDate>Tue, 08 Dec 2026 16:12:55 +0000</pubDate>
-      <sparkle:version>1.0.0</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+• A partir desta versão, o OMNI Voice baixa as próximas atualizações sozinho e instala quando o app é fechado ou o Mac reinicia, sem precisar aceitar um aviso.]]></description>
+      <pubDate>Tue, 08 Dec 2026 18:52:30 +0000</pubDate>
+      <sparkle:version>1.1.0</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/InovacaoRD/omni_voice_dist/releases/download/v1.0.0/OMNI.Voice.dmg"
-        sparkle:edSignature="7hzfwmre3n5sNRnSb72vBz97h1V4nwnSPOTufefkh47reLKaiqMbIoBR9CQlnkw26TfMao2iMpni+eX0rHC6Dg=="
-        length="8014522"
+        url="https://github.com/InovacaoRD/omni_voice_dist/releases/download/v1.1.0/OMNI.Voice.dmg"
+        sparkle:edSignature="gKSeJ+gGj0tTuN/4AaEaD+ad7zu+xDlN1vld/ItoRgulX/4qGqTvE8iN0EwGN2wP95yYJpC531du8Sp3DD+3CA=="
+        length="8014577"
         type="application/octet-stream" />
     </item>
   </channel>
