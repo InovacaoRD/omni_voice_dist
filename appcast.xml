@@ -6,18 +6,18 @@
     <description>Voz vira texto, instantâneo no Mac.</description>
     <language>pt-BR</language>
     <item>
-      <title>OMNI Voice 1.1.0</title>
-      <description><![CDATA[Versão 1.1.0 — atualizações automáticas.
+      <title>OMNI Voice 1.1.1</title>
+      <description><![CDATA[Versão 1.1.1 — correção do microfone de fones Bluetooth.
 
-• A partir desta versão, o OMNI Voice baixa as próximas atualizações sozinho e instala quando o app é fechado ou o Mac reinicia, sem precisar aceitar um aviso.]]></description>
-      <pubDate>Tue, 08 Dec 2026 18:52:30 +0000</pubDate>
-      <sparkle:version>1.1.0</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+• O microfone do AirPods (e de outros fones Bluetooth) volta a funcionar sozinho depois que o fone desconecta e reconecta, sem precisar reabrir o app.]]></description>
+      <pubDate>Wed, 09 Dec 2026 14:02:08 +0000</pubDate>
+      <sparkle:version>1.1.1</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/InovacaoRD/omni_voice_dist/releases/download/v1.1.0/OMNI.Voice.dmg"
-        sparkle:edSignature="gKSeJ+gGj0tTuN/4AaEaD+ad7zu+xDlN1vld/ItoRgulX/4qGqTvE8iN0EwGN2wP95yYJpC531du8Sp3DD+3CA=="
-        length="8014577"
+        url="https://github.com/InovacaoRD/omni_voice_dist/releases/download/v1.1.1/OMNI.Voice.dmg"
+        sparkle:edSignature="/hYktq3E30FbDUJcgThTO8DDCAOFhPGwLtgnwVg/mtPnCGN/2h0wSti7nKHQySuHe0TjQb+vstIdGUtWIHhDBQ=="
+        length="8019292"
         type="application/octet-stream" />
     </item>
   </channel>
