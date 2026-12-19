@@ -6,18 +6,19 @@
     <description>Voz vira texto, instantâneo no Mac.</description>
     <language>pt-BR</language>
     <item>
-      <title>OMNI Voice 1.1.2</title>
-      <description><![CDATA[Versão 1.1.2 — ditados longos completos.
+      <title>OMNI Voice 1.2.0</title>
+      <description><![CDATA[Versão 1.2.0 — curadoria do vocabulário.
 
-• O reconhecimento local da Apple não corta mais ditados longos: antes, depois das pausas, só ficava o último trecho; agora o texto sai inteiro.]]></description>
-      <pubDate>Sat, 19 Dec 2026 18:17:13 +0000</pubDate>
-      <sparkle:version>1.1.2</sparkle:version>
-      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+• O vocabulário agora chega ao reconhecimento local da Apple, que passa a preferir os seus termos (nomes, siglas, termos técnicos).
+• Nova curadoria na aba Vocabulário: cole a sua chave da Anthropic ou da OpenAI, escolha o modelo e rode. O app lê o histórico de ditados (só o texto), adiciona sozinho os termos técnicos e sugere trocas para você aprovar com um clique.]]></description>
+      <pubDate>Sat, 19 Dec 2026 18:45:10 +0000</pubDate>
+      <sparkle:version>1.2.0</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/InovacaoRD/omni_voice_dist/releases/download/v1.1.2/OMNI.Voice.dmg"
-        sparkle:edSignature="30klqurEhkeup0X12gfZoHJMunRIUWssMCpQZcF1DRghMYwIWiRKnS69z0g/7AsnqruVUkUKsKXXj0v/QowWCA=="
-        length="8022231"
+        url="https://github.com/InovacaoRD/omni_voice_dist/releases/download/v1.2.0/OMNI.Voice.dmg"
+        sparkle:edSignature="jF9IvHS8hQwaqDSWjrvD7NCDINVGuJO4g7wuyWpFwzGRNDUInztqj4WclNkWiw8HtxpOLk1YDq+TeW+WGnDiAw=="
+        length="8116536"
         type="application/octet-stream" />
     </item>
   </channel>
